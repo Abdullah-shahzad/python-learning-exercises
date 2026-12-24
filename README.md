@@ -10,16 +10,16 @@ Each directory contains independent scripts. Follow the lessons in order, or ope
 
 | Lesson | Examples included |
 | --- | --- |
-| [Week 1 · Day 1](Week%201:%20Python%20Foundations,%20Data%20Structures%20and%20Algorithms/Day%201:%20Python%20%20basic%20andControl%20Structures) | Variables, data types, formatted output, conditions, loops, and match statements |
-| [Week 1 · Day 2](Week%201:%20Python%20Foundations,%20Data%20Structures%20and%20Algorithms/Day%202:%20Functions) | Functions, Fibonacci, and math, datetime, os, and JSON modules |
-| [Week 1 · Day 3](Week%201:%20Python%20Foundations,%20Data%20Structures%20and%20Algorithms/Day%203:%20Lists,%20Tuples,%20Dictionaries%20,Sets%20and%20String) | Lists, tuples, dictionaries, comprehensions, and strings |
-| [Week 1 · Day 4](Week%201:%20Python%20Foundations,%20Data%20Structures%20and%20Algorithms/Day%204%20%28searching%20&%20sorting%29) | Linear and binary search; bubble, insertion, and selection sort |
-| [Week 1 · Day 5](Week%201:%20Python%20Foundations,%20Data%20Structures%20and%20Algorithms/Day%205%20exercise) | Calculator, leap-year check, list merging, and character frequencies |
-| [Week 2 · Day 1](Week%202:%20%28OOP%29%20and%20Advanced%20Concepts/Day%201:%20Classes,%20Objects,%20Inheritance) | Classes, instance/class/static methods, inheritance, overriding, and super() |
-| [Week 2 · Day 2](Week%202:%20%28OOP%29%20and%20Advanced%20Concepts/Day%202:%20Polymorphism,%20Encapsulation%20and%20Abstraction) | Polymorphism, encapsulation, abstract classes, and operator overloading |
-| [Week 2 · Day 3](Week%202:%20%28OOP%29%20and%20Advanced%20Concepts/Day%203:%20Exception%20Handling%20and%20File%20Handling) | Exceptions, custom exceptions, and CSV reading and writing |
-| [Week 2 · Day 4](Week%202:%20%28OOP%29%20and%20Advanced%20Concepts/Day%204:%20Iterators,%20Generators%20and%20Decorators) | Iterators, generators, decorators, map, reduce, filter, lambda, and zip |
-| [Week 2 · Day 5](Week%202:%20%28OOP%29%20and%20Advanced%20Concepts/Day%205%20%28exercise%29) | Bank-account exercise, vehicle hierarchy, CSV processing, and timing decorator |
+| [Week 1 · Day 1](./Week%201%3A%20Python%20Foundations%2C%20Data%20Structures%20and%20Algorithms/Day%201%3A%20Python%20%20basic%20andControl%20Structures) | Variables, data types, formatted output, conditions, loops, and match statements |
+| [Week 1 · Day 2](./Week%201%3A%20Python%20Foundations%2C%20Data%20Structures%20and%20Algorithms/Day%202%3A%20Functions) | Functions, Fibonacci, and math, datetime, os, and JSON modules |
+| [Week 1 · Day 3](./Week%201%3A%20Python%20Foundations%2C%20Data%20Structures%20and%20Algorithms/Day%203%3A%20Lists%2C%20Tuples%2C%20Dictionaries%20%2CSets%20and%20String) | Lists, tuples, dictionaries, comprehensions, and strings |
+| [Week 1 · Day 4](./Week%201%3A%20Python%20Foundations%2C%20Data%20Structures%20and%20Algorithms/Day%204%20%28searching%20%26%20sorting%29) | Linear and binary search; bubble, insertion, and selection sort |
+| [Week 1 · Day 5](./Week%201%3A%20Python%20Foundations%2C%20Data%20Structures%20and%20Algorithms/Day%205%20exercise) | Calculator, leap-year check, list merging, and character frequencies |
+| [Week 2 · Day 1](./Week%202%3A%20%28OOP%29%20and%20Advanced%20Concepts/Day%201%3A%20Classes%2C%20Objects%2C%20Inheritance) | Classes, instance/class/static methods, inheritance, overriding, and super() |
+| [Week 2 · Day 2](./Week%202%3A%20%28OOP%29%20and%20Advanced%20Concepts/Day%202%3A%20Polymorphism%2C%20Encapsulation%20and%20Abstraction) | Polymorphism, encapsulation, abstract classes, and operator overloading |
+| [Week 2 · Day 3](./Week%202%3A%20%28OOP%29%20and%20Advanced%20Concepts/Day%203%3A%20Exception%20Handling%20and%20File%20Handling) | Exceptions, custom exceptions, and CSV reading and writing |
+| [Week 2 · Day 4](./Week%202%3A%20%28OOP%29%20and%20Advanced%20Concepts/Day%204%3A%20Iterators%2C%20Generators%20and%20Decorators) | Iterators, generators, decorators, map, reduce, filter, lambda, and zip |
+| [Week 2 · Day 5](./Week%202%3A%20%28OOP%29%20and%20Advanced%20Concepts/Day%205%20%28exercise%29) | Bank-account exercise, vehicle hierarchy, CSV processing, and timing decorator |
 
 The original learning goals also include set operations and file handling with JSON. JSON examples are in Week 1, Day 2; the Week 1, Day 5 list-merging exercise demonstrates duplicate removal and sorting.
 
@@ -27,10 +27,10 @@ The original learning goals also include set operations and file handling with J
 
 | Directory | Contents |
 | --- | --- |
-| [Connecting DB](Connecting%20DB%20) | PostgreSQL connection examples and a CRUD wrapper using `psycopg2` |
-| [random_task](random_task) | Tuple-search practice and list deduplication |
-| [surprise_test](surprise_test) | Random-number analysis, palindrome/string exercises, and constrained integer input |
-| [temp1.py](temp1.py) | A small even/odd input exercise with exception handling |
+| [Connecting DB](./Connecting%20DB%20) | PostgreSQL connection examples and a CRUD wrapper using `psycopg2` |
+| [random_task](./random_task) | Tuple-search practice and list deduplication |
+| [surprise_test](./surprise_test) | Random-number analysis, palindrome/string exercises, and constrained integer input |
+| [temp1.py](./temp1.py) | A small even/odd input exercise with exception handling |
 
 ## Requirements
 
@@ -94,8 +94,8 @@ This reads and overwrites the neighboring `../Day 5 (exercise)/vehicles.csv` sam
 
 Similarly:
 
-- [module_json.py](Week%201:%20Python%20Foundations,%20Data%20Structures%20and%20Algorithms/Day%202:%20Functions/module_json.py) writes and then reads `data.json` in the current directory. Run it from its lesson directory to use the adjacent sample file.
-- [Task_3_CSVfile_read.py](Week%202:%20%28OOP%29%20and%20Advanced%20Concepts/Day%205%20%28exercise%29/Task_3_CSVfile_read.py) creates or overwrites `vehicles.csv` in the current directory. Run it from its own lesson directory to keep that output with the exercise.
+- [module_json.py](./Week%201%3A%20Python%20Foundations%2C%20Data%20Structures%20and%20Algorithms/Day%202%3A%20Functions/module_json.py) writes and then reads `data.json` in the current directory. Run it from its lesson directory to use the adjacent sample file.
+- [Task_3_CSVfile_read.py](./Week%202%3A%20%28OOP%29%20and%20Advanced%20Concepts/Day%205%20%28exercise%29/Task_3_CSVfile_read.py) creates or overwrites `vehicles.csv` in the current directory. Run it from its own lesson directory to keep that output with the exercise.
 
 ### PostgreSQL exercises
 
@@ -129,9 +129,9 @@ This is an example invocation after preparing the database and reviewing the con
 
 These notes come from source inspection. The repository has not been verified as a fully tested course or application.
 
-- [module.py](Week%201:%20Python%20Foundations,%20Data%20Structures%20and%20Algorithms/Day%202:%20Functions/module.py) imports `addition`, but the committed neighboring module is named `additon.py`; the import needs correction before that example can run.
-- [Leap year.py](Week%201:%20Python%20Foundations,%20Data%20Structures%20and%20Algorithms/Day%205%20exercise/Leap%20year.py) produces no result for century years divisible by 100 but not 400, such as 1900.
-- [keyfinding_tuple.py](random_task/keyfinding_tuple.py) compares an integer with whole tuples, so its current example does not find matching elements within those tuples.
+- [module.py](./Week%201%3A%20Python%20Foundations%2C%20Data%20Structures%20and%20Algorithms/Day%202%3A%20Functions/module.py) imports `addition`, but the committed neighboring module is named `additon.py`; the import needs correction before that example can run.
+- [Leap year.py](./Week%201%3A%20Python%20Foundations%2C%20Data%20Structures%20and%20Algorithms/Day%205%20exercise/Leap%20year.py) produces no result for century years divisible by 100 but not 400, such as 1900.
+- [keyfinding_tuple.py](./random_task/keyfinding_tuple.py) compares an integer with whole tuples, so its current example does not find matching elements within those tuples.
 - Some interactive examples assume valid input. The bank-account examples are OOP exercises, with incomplete transaction validation.
 - CSV and JSON exercises can overwrite sample data, as described above.
 - The database exercises require separate setup and contain hardcoded credentials. Their validity has not been checked; this README does not reproduce the values.
